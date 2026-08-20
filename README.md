@@ -1,16 +1,16 @@
-# 🎅 Traveling Santa 2018: Prime Paths (Kaggle Optimization Challenge)
+# Traveling Santa 2018: Prime Paths (Kaggle Optimization Challenge)
 
 An evolutionary **Genetic Algorithm (GA)** implementation designed to solve the NP-hard **Traveling Salesperson Problem (TSP)** with periodic prime-index distance penalties on Kaggle's Traveling Santa benchmark dataset.
 
 ---
 
-## 📌 Problem Overview
+## Problem Overview
 - **Objective:** Find the global shortest Euclidean tour visiting all target cities and returning to the North Pole (`CityId = 0`).
 - **Carrot / Prime Constraint:** Every 10th step incurs a **10% distance penalty** unless the step originates from a prime-numbered `CityId`.
 
 ---
 
-## ⚙️ Algorithmic Implementation
+## Algorithmic Implementation
 - **Data Structures & Search:** Sieve of Eratosthenes ($O(N \log \log N)$) for $O(1)$ prime lookups; precomputed Euclidean pairwise distance matrices.
 - **Genetic Engine (DEAP):**
   - **Representation:** 0-indexed permutation chromosome of city sequences.
@@ -21,14 +21,14 @@ An evolutionary **Genetic Algorithm (GA)** implementation designed to solve the 
 
 ---
 
-## 📊 Results & Visualization
+## Results & Visualization
 The algorithm converges across successive generations, balancing geometric proximity with prime-step alignments.
 
 ![Optimization Convergence & Route](santa_optimization_result.png)
 
 ---
 
-## 🚀 How to Run
+## How to Run
 ```bash
 # 1. Install requirements
 pip install -r requirements.txt
